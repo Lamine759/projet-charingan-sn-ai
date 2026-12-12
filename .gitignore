@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+*.db
+*.sqlite3
+.pytest_cache/
+node_modules/
+dist/
+ai-models/*.gguf
+ai-models/*.bin
+ai-models/*.safetensors

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHARINGAN-SN-AI | Plateforme Multi-Agents</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <h1>CHARINGAN-SN-AI</h1>
+        <span id="statusBadge" class="badge">Hors ligne</span>
+      </div>
+      <button id="newSessionBtn" class="btn-primary" type="button">+ Nouvelle session</button>
+      <div class="sessions-header">Sessions enregistrées</div>
+      <div id="sessionsList" class="sessions-list"></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <label>
+          Agent :
+          <select id="agentSelect">
+            <option value="">Auto-détection</option>
+            <option value="chat">chat (Général)</option>
+            <option value="code">code (Développement)</option>
+            <option value="document">document (Synthèse)</option>
+            <option value="research">research (Analyse)</option>
+          </select>
+        </label>
+
+        <label>
+          Modèle :
+          <input id="modelInput" type="text" placeholder="ex: llama3.2" />
+        </label>
+
+        <label>
+          Session :
+          <input id="sessionInput" type="text" value="session-principale" />
+        </label>
+      </header>
+
+      <section id="chatFeed" class="chat-feed">
+        <div class="message assistant">
+          <div class="message-meta">SYSTÈME • CHARINGAN-SN-AI</div>
+          Bienvenue sur CHARINGAN-SN-AI. Posez une question technique, demandez une synthèse documentaire ou lancez une analyse.
+        </div>
+      </section>
+
+      <form id="chatForm" class="composer">
+        <textarea id="promptInput" placeholder="Écrivez votre requête ici... (Entrée pour envoyer, Maj+Entrée pour un saut de ligne)" required></textarea>
+        <button id="sendBtn" class="btn-primary" type="submit">Envoyer</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
